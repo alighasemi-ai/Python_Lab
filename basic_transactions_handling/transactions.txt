@@ -1,0 +1,9 @@
+income,Salary,15000000,work
+expense,Coffee,120000,food
+expense,Internet,450000,bills
+
+expense,BadLine,abc,food
+income,Freelance,3000000,work
+invalid,Something,1000,other
+expense,BrokenLine
+expense,Laptop,-50000,tech
